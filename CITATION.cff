@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Complete Resolution of Problem 2.9 (V. Makaridina) from *The Lyapin's Notebook*"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/lyapin-problem-2-9-ordered-semigroups-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
